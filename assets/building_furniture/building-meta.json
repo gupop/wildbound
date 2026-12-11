@@ -1,0 +1,319 @@
+{
+  "wood_floor": {
+    "category": "floor",
+    "width": 32,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": null,
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "stone_floor": {
+    "category": "floor",
+    "width": 32,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": null,
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "timber_wall": {
+    "category": "wall",
+    "width": 32,
+    "height": 40,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -16,
+      "y": -16,
+      "width": 32,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "stone_wall": {
+    "category": "wall",
+    "width": 32,
+    "height": 40,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -16,
+      "y": -16,
+      "width": 32,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "door": {
+    "category": "door",
+    "width": 32,
+    "height": 48,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -16,
+      "y": -16,
+      "width": 32,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "window": {
+    "category": "wall",
+    "width": 32,
+    "height": 40,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -16,
+      "y": -16,
+      "width": 32,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "moss_roof_gable": {
+    "category": "roof",
+    "width": 96,
+    "height": 80,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": null,
+    "footprintTiles": [
+      3,
+      1
+    ]
+  },
+  "fence_horizontal": {
+    "category": "fence",
+    "width": 64,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -32,
+      "y": -16,
+      "width": 64,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "bed": {
+    "category": "furniture",
+    "width": 48,
+    "height": 48,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -24,
+      "y": -16,
+      "width": 48,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "table": {
+    "category": "furniture",
+    "width": 48,
+    "height": 44,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -24,
+      "y": -16,
+      "width": 48,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "chair": {
+    "category": "furniture",
+    "width": 28,
+    "height": 40,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -14,
+      "y": -16,
+      "width": 28,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "chest": {
+    "category": "furniture",
+    "width": 40,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -20,
+      "y": -16,
+      "width": 40,
+      "height": 16
+    },
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "workbench": {
+    "category": "station",
+    "width": 64,
+    "height": 60,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -32,
+      "y": -16,
+      "width": 64,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "furnace": {
+    "category": "station",
+    "width": 64,
+    "height": 64,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -32,
+      "y": -16,
+      "width": 64,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "campfire": {
+    "category": "station",
+    "width": 48,
+    "height": 42,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -24,
+      "y": -16,
+      "width": 48,
+      "height": 16
+    },
+    "footprintTiles": [
+      2,
+      1
+    ]
+  },
+  "cottage": {
+    "category": "building",
+    "width": 128,
+    "height": 120,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": {
+      "x": -48,
+      "y": -44,
+      "width": 96,
+      "height": 44
+    },
+    "footprintTiles": [
+      4,
+      2
+    ]
+  },
+  "wood_floor_mirror": {
+    "category": "floor",
+    "width": 32,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": null,
+    "footprintTiles": [
+      1,
+      1
+    ]
+  },
+  "stone_floor_mirror": {
+    "category": "floor",
+    "width": 32,
+    "height": 32,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "collision": null,
+    "footprintTiles": [
+      1,
+      1
+    ]
+  }
+}

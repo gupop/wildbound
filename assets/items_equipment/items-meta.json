@@ -1,0 +1,1241 @@
+{
+  "pack": "Wildbound Items & Equipment V2",
+  "artDirection": "Enchanted Woodland",
+  "version": "2.0",
+  "grid": {
+    "columns": 8,
+    "rows": 8,
+    "frameWidth": 32,
+    "frameHeight": 32
+  },
+  "categoryOrder": [
+    "weapons",
+    "tools",
+    "armor",
+    "crafting_materials",
+    "resources",
+    "food",
+    "recovery_potions",
+    "magic_items"
+  ],
+  "indexConvention": "zero-based row-major",
+  "gameplayStatsIncluded": false,
+  "items": [
+    {
+      "id": "iron_sword",
+      "name": "Iron Sword",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "iron_sword",
+      "index": 0,
+      "row": 0,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "stone_spear",
+      "name": "Stone Spear",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "stone_spear",
+      "index": 1,
+      "row": 0,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "hunter_bow",
+      "name": "Hunter Bow",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "hunter_bow",
+      "index": 2,
+      "row": 0,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "flint_dagger",
+      "name": "Flint Dagger",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "flint_dagger",
+      "index": 3,
+      "row": 0,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wooden_club",
+      "name": "Wooden Club",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "wooden_club",
+      "index": 4,
+      "row": 0,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "battle_axe",
+      "name": "Battle Axe",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "battle_axe",
+      "index": 5,
+      "row": 0,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wooden_crossbow",
+      "name": "Wooden Crossbow",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "wooden_crossbow",
+      "index": 6,
+      "row": 0,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "thornwood_staff",
+      "name": "Thornwood Staff",
+      "category": "weapons",
+      "texture": "wildbound-items-v2",
+      "frame": "thornwood_staff",
+      "index": 7,
+      "row": 0,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "woodcutter_axe",
+      "name": "Woodcutter Axe",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "woodcutter_axe",
+      "index": 8,
+      "row": 1,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "iron_pickaxe",
+      "name": "Iron Pickaxe",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "iron_pickaxe",
+      "index": 9,
+      "row": 1,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "garden_hoe",
+      "name": "Garden Hoe",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "garden_hoe",
+      "index": 10,
+      "row": 1,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "spade",
+      "name": "Spade",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "spade",
+      "index": 11,
+      "row": 1,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "sickle",
+      "name": "Sickle",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "sickle",
+      "index": 12,
+      "row": 1,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "fishing_rod",
+      "name": "Fishing Rod",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "fishing_rod",
+      "index": 13,
+      "row": 1,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "copper_watering_can",
+      "name": "Copper Watering Can",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "copper_watering_can",
+      "index": 14,
+      "row": 1,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wooden_torch",
+      "name": "Wooden Torch",
+      "category": "tools",
+      "texture": "wildbound-items-v2",
+      "frame": "wooden_torch",
+      "index": 15,
+      "row": 1,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_hood",
+      "name": "Leather Hood",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_hood",
+      "index": 16,
+      "row": 2,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_tunic",
+      "name": "Leather Tunic",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_tunic",
+      "index": 17,
+      "row": 2,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_gloves",
+      "name": "Leather Gloves",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_gloves",
+      "index": 18,
+      "row": 2,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_boots",
+      "name": "Leather Boots",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_boots",
+      "index": 19,
+      "row": 2,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wooden_shield",
+      "name": "Wooden Shield",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "wooden_shield",
+      "index": 20,
+      "row": 2,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "iron_helmet",
+      "name": "Iron Helmet",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "iron_helmet",
+      "index": 21,
+      "row": 2,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "ranger_cloak",
+      "name": "Ranger Cloak",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "ranger_cloak",
+      "index": 22,
+      "row": 2,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_belt",
+      "name": "Leather Belt",
+      "category": "armor",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_belt",
+      "index": 23,
+      "row": 2,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "leather_hide",
+      "name": "Leather Hide",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "leather_hide",
+      "index": 24,
+      "row": 3,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "fur_pelt",
+      "name": "Fur Pelt",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "fur_pelt",
+      "index": 25,
+      "row": 3,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "coiled_rope",
+      "name": "Coiled Rope",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "coiled_rope",
+      "index": 26,
+      "row": 3,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "linen_cloth",
+      "name": "Linen Cloth",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "linen_cloth",
+      "index": 27,
+      "row": 3,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "iron_ingot",
+      "name": "Iron Ingot",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "iron_ingot",
+      "index": 28,
+      "row": 3,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wooden_planks",
+      "name": "Wooden Planks",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "wooden_planks",
+      "index": 29,
+      "row": 3,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "thread_spool",
+      "name": "Thread Spool",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "thread_spool",
+      "index": 30,
+      "row": 3,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "amber_resin",
+      "name": "Amber Resin",
+      "category": "crafting_materials",
+      "texture": "wildbound-items-v2",
+      "frame": "amber_resin",
+      "index": 31,
+      "row": 3,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "oak_log",
+      "name": "Oak Log",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "oak_log",
+      "index": 32,
+      "row": 4,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "stone_chunk",
+      "name": "Stone Chunk",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "stone_chunk",
+      "index": 33,
+      "row": 4,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "copper_ore",
+      "name": "Copper Ore",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "copper_ore",
+      "index": 34,
+      "row": 4,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "coal",
+      "name": "Coal",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "coal",
+      "index": 35,
+      "row": 4,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "plant_fiber",
+      "name": "Plant Fiber",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "plant_fiber",
+      "index": 36,
+      "row": 4,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "wolf_fang",
+      "name": "Wolf Fang",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "wolf_fang",
+      "index": 37,
+      "row": 4,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "bat_wing",
+      "name": "Bat Wing",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "bat_wing",
+      "index": 38,
+      "row": 4,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "slime_gel",
+      "name": "Slime Gel",
+      "category": "resources",
+      "texture": "wildbound-items-v2",
+      "frame": "slime_gel",
+      "index": 39,
+      "row": 4,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "red_apple",
+      "name": "Red Apple",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "red_apple",
+      "index": 40,
+      "row": 5,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "carrot",
+      "name": "Carrot",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "carrot",
+      "index": 41,
+      "row": 5,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "forest_mushroom",
+      "name": "Forest Mushroom",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "forest_mushroom",
+      "index": 42,
+      "row": 5,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "bread",
+      "name": "Bread",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "bread",
+      "index": 43,
+      "row": 5,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "cooked_meat",
+      "name": "Cooked Meat",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "cooked_meat",
+      "index": 44,
+      "row": 5,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "woodland_berries",
+      "name": "Woodland Berries",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "woodland_berries",
+      "index": 45,
+      "row": 5,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "grilled_fish",
+      "name": "Grilled Fish",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "grilled_fish",
+      "index": 46,
+      "row": 5,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "vegetable_stew",
+      "name": "Vegetable Stew",
+      "category": "food",
+      "texture": "wildbound-items-v2",
+      "frame": "vegetable_stew",
+      "index": 47,
+      "row": 5,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "health_potion",
+      "name": "Health Potion",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "health_potion",
+      "index": 48,
+      "row": 6,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "mana_potion",
+      "name": "Mana Potion",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "mana_potion",
+      "index": 49,
+      "row": 6,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "stamina_potion",
+      "name": "Stamina Potion",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "stamina_potion",
+      "index": 50,
+      "row": 6,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "antidote",
+      "name": "Antidote",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "antidote",
+      "index": 51,
+      "row": 6,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "greater_health_flask",
+      "name": "Greater Health Flask",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "greater_health_flask",
+      "index": 52,
+      "row": 6,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "regeneration_potion",
+      "name": "Regeneration Potion",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "regeneration_potion",
+      "index": 53,
+      "row": 6,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "restorative_elixir",
+      "name": "Restorative Elixir",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "restorative_elixir",
+      "index": 54,
+      "row": 6,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "cleansing_vial",
+      "name": "Cleansing Vial",
+      "category": "recovery_potions",
+      "texture": "wildbound-items-v2",
+      "frame": "cleansing_vial",
+      "index": 55,
+      "row": 6,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "forest_crystal",
+      "name": "Forest Crystal",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "forest_crystal",
+      "index": 56,
+      "row": 7,
+      "column": 0,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "rune_stone",
+      "name": "Rune Stone",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "rune_stone",
+      "index": 57,
+      "row": 7,
+      "column": 1,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "ancient_core",
+      "name": "Ancient Core",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "ancient_core",
+      "index": 58,
+      "row": 7,
+      "column": 2,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "fairy_dust",
+      "name": "Fairy Dust",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "fairy_dust",
+      "index": 59,
+      "row": 7,
+      "column": 3,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "spell_scroll",
+      "name": "Spell Scroll",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "spell_scroll",
+      "index": 60,
+      "row": 7,
+      "column": 4,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "jade_leaf_amulet",
+      "name": "Jade Leaf Amulet",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "jade_leaf_amulet",
+      "index": 61,
+      "row": 7,
+      "column": 5,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "amethyst_ring",
+      "name": "Amethyst Ring",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "amethyst_ring",
+      "index": 62,
+      "row": 7,
+      "column": 6,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    },
+    {
+      "id": "mossy_spellbook",
+      "name": "Mossy Spellbook",
+      "category": "magic_items",
+      "texture": "wildbound-items-v2",
+      "frame": "mossy_spellbook",
+      "index": 63,
+      "row": 7,
+      "column": 7,
+      "frameSize": {
+        "width": 32,
+        "height": 32
+      },
+      "origin": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "assetType": "static_inventory_icon"
+    }
+  ]
+}

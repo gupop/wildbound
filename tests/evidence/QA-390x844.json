@@ -1,0 +1,93 @@
+{
+  "testedAt": "2026-12-11T03:59:30.576Z",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "engine": "3.90.0",
+  "scope": "Real browser runtime; deterministic state fixtures. Joystick mapping test calls the shared input handler, not physical touch.",
+  "pass": true,
+  "results": [
+    {
+      "name": "Phaser 3.90 runtime and all nine packs",
+      "pass": true
+    },
+    {
+      "name": "Six monster species and six crops",
+      "pass": true
+    },
+    {
+      "name": "Gather wood and stone, remove depleted nodes",
+      "pass": true
+    },
+    {
+      "name": "Action cooldown and stamina prevent spam",
+      "pass": true
+    },
+    {
+      "name": "Building deductions, overlap rejection and wall collision",
+      "pass": true
+    },
+    {
+      "name": "Six crop types plant, reject early harvest, mature and yield seeds",
+      "pass": true
+    },
+    {
+      "name": "Combat damage, loot and enemy attacks",
+      "pass": true
+    },
+    {
+      "name": "Crafting consumes resources, rejects insufficient funds",
+      "pass": true
+    },
+    {
+      "name": "All 64 item recipes reachable",
+      "pass": true
+    },
+    {
+      "name": "24-slot inventory rejects overflow atomically",
+      "pass": true
+    },
+    {
+      "name": "Armor and recovery item effects",
+      "pass": true
+    },
+    {
+      "name": "Food, hunger, death and respawn",
+      "pass": true
+    },
+    {
+      "name": "World boundary, water and object collisions",
+      "pass": true
+    },
+    {
+      "name": "Pause halts simulation and clears input",
+      "pass": true
+    },
+    {
+      "name": "Joystick directional mapping and release",
+      "pass": true
+    },
+    {
+      "name": "Quest reward can only be claimed once",
+      "pass": true
+    },
+    {
+      "name": "Save/load round trip and corrupt save rejection",
+      "pass": true
+    },
+    {
+      "name": "Weather modes and dynamic lights",
+      "pass": true
+    },
+    {
+      "name": "Responsive layout and touch controls",
+      "pass": true
+    },
+    {
+      "name": "Native scene renders after state restoration",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

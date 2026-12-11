@@ -1,0 +1,395 @@
+{
+  "frameSize": 128,
+  "monsters": {
+    "forest_slime": {
+      "displayName": "Forest Slime",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 18,
+        "height": 12
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "forest_slime/idle/00",
+            "forest_slime/idle/01",
+            "forest_slime/idle/02",
+            "forest_slime/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "forest_slime/move/00",
+            "forest_slime/move/01",
+            "forest_slime/move/02",
+            "forest_slime/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "forest_slime/attack/00",
+            "forest_slime/attack/01",
+            "forest_slime/attack/02",
+            "forest_slime/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "forest_slime/hurt/00",
+            "forest_slime/hurt/01",
+            "forest_slime/hurt/02",
+            "forest_slime/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "forest_slime/death/00",
+            "forest_slime/death/01",
+            "forest_slime/death/02",
+            "forest_slime/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "front",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    },
+    "wild_boar": {
+      "displayName": "Wild Boar",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 29,
+        "height": 12
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "wild_boar/idle/00",
+            "wild_boar/idle/01",
+            "wild_boar/idle/02",
+            "wild_boar/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "wild_boar/move/00",
+            "wild_boar/move/01",
+            "wild_boar/move/02",
+            "wild_boar/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "wild_boar/attack/00",
+            "wild_boar/attack/01",
+            "wild_boar/attack/02",
+            "wild_boar/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "wild_boar/hurt/00",
+            "wild_boar/hurt/01",
+            "wild_boar/hurt/02",
+            "wild_boar/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "wild_boar/death/00",
+            "wild_boar/death/01",
+            "wild_boar/death/02",
+            "wild_boar/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "left",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    },
+    "dire_wolf": {
+      "displayName": "Dire Wolf",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 32,
+        "height": 12
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "dire_wolf/idle/00",
+            "dire_wolf/idle/01",
+            "dire_wolf/idle/02",
+            "dire_wolf/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "dire_wolf/move/00",
+            "dire_wolf/move/01",
+            "dire_wolf/move/02",
+            "dire_wolf/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "dire_wolf/attack/00",
+            "dire_wolf/attack/01",
+            "dire_wolf/attack/02",
+            "dire_wolf/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "dire_wolf/hurt/00",
+            "dire_wolf/hurt/01",
+            "dire_wolf/hurt/02",
+            "dire_wolf/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "dire_wolf/death/00",
+            "dire_wolf/death/01",
+            "dire_wolf/death/02",
+            "dire_wolf/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "left",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    },
+    "mushroom_spirit": {
+      "displayName": "Mushroom Spirit",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 19,
+        "height": 12
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "mushroom_spirit/idle/00",
+            "mushroom_spirit/idle/01",
+            "mushroom_spirit/idle/02",
+            "mushroom_spirit/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "mushroom_spirit/move/00",
+            "mushroom_spirit/move/01",
+            "mushroom_spirit/move/02",
+            "mushroom_spirit/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "mushroom_spirit/attack/00",
+            "mushroom_spirit/attack/01",
+            "mushroom_spirit/attack/02",
+            "mushroom_spirit/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "mushroom_spirit/hurt/00",
+            "mushroom_spirit/hurt/01",
+            "mushroom_spirit/hurt/02",
+            "mushroom_spirit/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "mushroom_spirit/death/00",
+            "mushroom_spirit/death/01",
+            "mushroom_spirit/death/02",
+            "mushroom_spirit/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "front",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    },
+    "cave_bat": {
+      "displayName": "Cave Bat",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 26,
+        "height": 12
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "cave_bat/idle/00",
+            "cave_bat/idle/01",
+            "cave_bat/idle/02",
+            "cave_bat/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "cave_bat/move/00",
+            "cave_bat/move/01",
+            "cave_bat/move/02",
+            "cave_bat/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "cave_bat/attack/00",
+            "cave_bat/attack/01",
+            "cave_bat/attack/02",
+            "cave_bat/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "cave_bat/hurt/00",
+            "cave_bat/hurt/01",
+            "cave_bat/hurt/02",
+            "cave_bat/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "cave_bat/death/00",
+            "cave_bat/death/01",
+            "cave_bat/death/02",
+            "cave_bat/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "front",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    },
+    "ancient_golem": {
+      "displayName": "Ancient Golem",
+      "origin": {
+        "x": 0.5,
+        "y": 0.9375
+      },
+      "body": {
+        "width": 46,
+        "height": 26
+      },
+      "animations": {
+        "idle": {
+          "frames": [
+            "ancient_golem/idle/00",
+            "ancient_golem/idle/01",
+            "ancient_golem/idle/02",
+            "ancient_golem/idle/03"
+          ],
+          "frameRate": 3,
+          "repeat": -1
+        },
+        "move": {
+          "frames": [
+            "ancient_golem/move/00",
+            "ancient_golem/move/01",
+            "ancient_golem/move/02",
+            "ancient_golem/move/03"
+          ],
+          "frameRate": 7,
+          "repeat": -1
+        },
+        "attack": {
+          "frames": [
+            "ancient_golem/attack/00",
+            "ancient_golem/attack/01",
+            "ancient_golem/attack/02",
+            "ancient_golem/attack/03"
+          ],
+          "frameRate": 9,
+          "repeat": 0
+        },
+        "hurt": {
+          "frames": [
+            "ancient_golem/hurt/00",
+            "ancient_golem/hurt/01",
+            "ancient_golem/hurt/02",
+            "ancient_golem/hurt/03"
+          ],
+          "frameRate": 10,
+          "repeat": 0
+        },
+        "death": {
+          "frames": [
+            "ancient_golem/death/00",
+            "ancient_golem/death/01",
+            "ancient_golem/death/02",
+            "ancient_golem/death/03"
+          ],
+          "frameRate": 6,
+          "repeat": 0
+        }
+      },
+      "facing": "front",
+      "notes": "Prototype animation: sourced poses plus procedural transformations; hurt/death are stylized effects."
+    }
+  }
+}

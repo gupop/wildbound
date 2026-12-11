@@ -1,0 +1,85 @@
+{
+  "packs": [
+    {
+      "pack": "forest",
+      "dimensions": [
+        512,
+        512
+      ],
+      "frames": 16,
+      "bounds": true
+    },
+    {
+      "pack": "building",
+      "dimensions": [
+        512,
+        512
+      ],
+      "frames": 18,
+      "bounds": true
+    },
+    {
+      "pack": "farming",
+      "dimensions": [
+        128,
+        288
+      ],
+      "frames": 36,
+      "bounds": true
+    },
+    {
+      "pack": "monsters",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "frames": 120,
+      "bounds": true
+    },
+    {
+      "pack": "items",
+      "dimensions": [
+        256,
+        256
+      ],
+      "frames": 64,
+      "bounds": true
+    },
+    {
+      "pack": "ui",
+      "dimensions": [
+        256,
+        128
+      ],
+      "frames": 32,
+      "bounds": true
+    },
+    {
+      "pack": "weather",
+      "dimensions": [
+        256,
+        32
+      ],
+      "frames": 8,
+      "bounds": true
+    },
+    {
+      "pack": "character",
+      "dimensions": [
+        1024,
+        448
+      ],
+      "validated": true
+    },
+    {
+      "pack": "terrain",
+      "dimensions": [
+        512,
+        256
+      ],
+      "validated": true
+    }
+  ],
+  "alpha1Unchanged": true,
+  "alpha1SHA256": "77c7f2a8967fbfa2f061183206ffee09d305995d31b479c3c24b1bb34ba645a0"
+}

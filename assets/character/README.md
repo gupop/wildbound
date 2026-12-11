@@ -1,0 +1,3 @@
+# Wildbound Character V2 — Enchanted Woodland
+
+Transparent PNG, 1024 × 448 pixels, 16 columns × 7 rows, frame size 64 × 64. Body nominal height 48 px; extra room for tools. Foot origin (0.5, 0.875). Direction order down, left, right, up; 4 frames per animation. Rows: idle, walk, run, chop, mine, plant, attack. Use pixelArt:true in Phaser game config and integer camera zoom. Actions are prototype composites (body poses reused and pixel tools drawn over them), and run reuses walking poses with timing and bob changes. This pack has not been integrated or run in Phaser yet. Preview.html plays actual frames independently using Canvas; no external dependencies.

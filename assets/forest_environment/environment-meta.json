@@ -1,0 +1,233 @@
+{
+  "pine_teal": {
+    "width": 102,
+    "height": 144,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "tree",
+    "collision": {
+      "x": -15,
+      "y": -16,
+      "width": 29,
+      "height": 16
+    },
+    "harvestable": true
+  },
+  "pine_moss": {
+    "width": 92,
+    "height": 144,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "tree",
+    "collision": {
+      "x": -13,
+      "y": -16,
+      "width": 26,
+      "height": 16
+    },
+    "harvestable": true
+  },
+  "pine_amber": {
+    "width": 84,
+    "height": 122,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "tree",
+    "collision": {
+      "x": -12,
+      "y": -16,
+      "width": 24,
+      "height": 16
+    },
+    "harvestable": true
+  },
+  "ancient_tree": {
+    "width": 146,
+    "height": 160,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "tree",
+    "collision": {
+      "x": -21,
+      "y": -16,
+      "width": 41,
+      "height": 16
+    },
+    "harvestable": true
+  },
+  "pine_young": {
+    "width": 57,
+    "height": 72,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "tree",
+    "collision": {
+      "x": -8,
+      "y": -16,
+      "width": 16,
+      "height": 16
+    },
+    "harvestable": true
+  },
+  "fern": {
+    "width": 52,
+    "height": 38,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "foliage",
+    "collision": null,
+    "harvestable": false
+  },
+  "berry_bush": {
+    "width": 61,
+    "height": 46,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "foliage",
+    "collision": null,
+    "harvestable": true
+  },
+  "flower_bush": {
+    "width": 60,
+    "height": 46,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "foliage",
+    "collision": null,
+    "harvestable": false
+  },
+  "wildflowers": {
+    "width": 44,
+    "height": 34,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "foliage",
+    "collision": null,
+    "harvestable": false
+  },
+  "mushrooms": {
+    "width": 41,
+    "height": 37,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "foliage",
+    "collision": null,
+    "harvestable": true
+  },
+  "moss_boulder": {
+    "width": 95,
+    "height": 58,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "rock",
+    "collision": {
+      "x": -31,
+      "y": -13,
+      "width": 62,
+      "height": 13
+    },
+    "harvestable": true
+  },
+  "moss_rocks": {
+    "width": 70,
+    "height": 46,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "rock",
+    "collision": {
+      "x": -23,
+      "y": -10,
+      "width": 46,
+      "height": 10
+    },
+    "harvestable": true
+  },
+  "stump": {
+    "width": 79,
+    "height": 62,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "wood",
+    "collision": {
+      "x": -26,
+      "y": -14,
+      "width": 51,
+      "height": 14
+    },
+    "harvestable": true
+  },
+  "fallen_log": {
+    "width": 66,
+    "height": 50,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "wood",
+    "collision": {
+      "x": -22,
+      "y": -11,
+      "width": 43,
+      "height": 11
+    },
+    "harvestable": true
+  },
+  "ruin_arch": {
+    "width": 119,
+    "height": 94,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "ruin",
+    "collision": {
+      "x": -39,
+      "y": -16,
+      "width": 77,
+      "height": 16
+    },
+    "harvestable": false
+  },
+  "ruin_pillar": {
+    "width": 80,
+    "height": 92,
+    "origin": {
+      "x": 0.5,
+      "y": 1
+    },
+    "category": "ruin",
+    "collision": {
+      "x": -26,
+      "y": -16,
+      "width": 52,
+      "height": 16
+    },
+    "harvestable": false
+  }
+}

@@ -1,0 +1,399 @@
+{
+  "frames": {
+    "ancient_tree": {
+      "frame": {
+        "x": 2,
+        "y": 2,
+        "w": 146,
+        "h": 160
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 146,
+        "h": 160
+      },
+      "sourceSize": {
+        "w": 146,
+        "h": 160
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "pine_teal": {
+      "frame": {
+        "x": 152,
+        "y": 2,
+        "w": 102,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 102,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 102,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "pine_moss": {
+      "frame": {
+        "x": 258,
+        "y": 2,
+        "w": 92,
+        "h": 144
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 92,
+        "h": 144
+      },
+      "sourceSize": {
+        "w": 92,
+        "h": 144
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "pine_amber": {
+      "frame": {
+        "x": 354,
+        "y": 2,
+        "w": 84,
+        "h": 122
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 84,
+        "h": 122
+      },
+      "sourceSize": {
+        "w": 84,
+        "h": 122
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "ruin_arch": {
+      "frame": {
+        "x": 2,
+        "y": 166,
+        "w": 119,
+        "h": 94
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 119,
+        "h": 94
+      },
+      "sourceSize": {
+        "w": 119,
+        "h": 94
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "ruin_pillar": {
+      "frame": {
+        "x": 125,
+        "y": 166,
+        "w": 80,
+        "h": 92
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 80,
+        "h": 92
+      },
+      "sourceSize": {
+        "w": 80,
+        "h": 92
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "pine_young": {
+      "frame": {
+        "x": 209,
+        "y": 166,
+        "w": 57,
+        "h": 72
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 57,
+        "h": 72
+      },
+      "sourceSize": {
+        "w": 57,
+        "h": 72
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "stump": {
+      "frame": {
+        "x": 270,
+        "y": 166,
+        "w": 79,
+        "h": 62
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 79,
+        "h": 62
+      },
+      "sourceSize": {
+        "w": 79,
+        "h": 62
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "moss_boulder": {
+      "frame": {
+        "x": 353,
+        "y": 166,
+        "w": 95,
+        "h": 58
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 95,
+        "h": 58
+      },
+      "sourceSize": {
+        "w": 95,
+        "h": 58
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "fallen_log": {
+      "frame": {
+        "x": 2,
+        "y": 264,
+        "w": 66,
+        "h": 50
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 66,
+        "h": 50
+      },
+      "sourceSize": {
+        "w": 66,
+        "h": 50
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "berry_bush": {
+      "frame": {
+        "x": 72,
+        "y": 264,
+        "w": 61,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 61,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 61,
+        "h": 46
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "flower_bush": {
+      "frame": {
+        "x": 137,
+        "y": 264,
+        "w": 60,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 60,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 60,
+        "h": 46
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "moss_rocks": {
+      "frame": {
+        "x": 201,
+        "y": 264,
+        "w": 70,
+        "h": 46
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 70,
+        "h": 46
+      },
+      "sourceSize": {
+        "w": 70,
+        "h": 46
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "fern": {
+      "frame": {
+        "x": 275,
+        "y": 264,
+        "w": 52,
+        "h": 38
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 52,
+        "h": 38
+      },
+      "sourceSize": {
+        "w": 52,
+        "h": 38
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "mushrooms": {
+      "frame": {
+        "x": 331,
+        "y": 264,
+        "w": 41,
+        "h": 37
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 41,
+        "h": 37
+      },
+      "sourceSize": {
+        "w": 41,
+        "h": 37
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    },
+    "wildflowers": {
+      "frame": {
+        "x": 376,
+        "y": 264,
+        "w": 44,
+        "h": 34
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 44,
+        "h": 34
+      },
+      "sourceSize": {
+        "w": 44,
+        "h": 34
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 1
+      }
+    }
+  },
+  "meta": {
+    "app": "Wildbound",
+    "version": "2.0",
+    "image": "forest-v2.png",
+    "format": "RGBA8888",
+    "size": {
+      "w": 512,
+      "h": 512
+    },
+    "scale": "1"
+  }
+}

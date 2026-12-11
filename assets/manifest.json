@@ -1,0 +1,47 @@
+[
+  {
+    "pack": "character",
+    "source": "Wildbound_Character_V2.zip",
+    "sha256": "e95f738bff16866bc91aec394c5e79a6e36c1b8167a11cd591d22f91871fb687"
+  },
+  {
+    "pack": "terrain",
+    "source": "Wildbound_Terrain_V2.zip",
+    "sha256": "a76c74cde926f5fbc5fa5b497b2a560cf2513ef43588550a2f822b04c26bea4f"
+  },
+  {
+    "pack": "lighting_weather",
+    "source": "Wildbound_Lighting_Weather_V2.zip",
+    "sha256": "d02cb087bae83b8bbd70b199aaa14ab5469caf1609fa4be72cf64d1b92209bd1"
+  },
+  {
+    "pack": "building_furniture",
+    "source": "Wildbound_Building_Furniture_V2.zip",
+    "sha256": "df2a526f1a01bcf0e495a2cd617e46473a7df4c7baa59896d0b9d8a574029724"
+  },
+  {
+    "pack": "game_ui_hud",
+    "source": "Wildbound_Game_UI_HUD_V2.zip",
+    "sha256": "67927d665634eeed91b3b35e4a0a295c0c3710177aa2fa2d3ab3a3f01f1b8ae1"
+  },
+  {
+    "pack": "farming_crops",
+    "source": "Wildbound_Farming_Crops_V2.zip",
+    "sha256": "c04dba7f71eb06a1ca1138f06ae9405422041b5a9bbed87067739ec99bd43bba"
+  },
+  {
+    "pack": "monsters_bosses",
+    "source": "Wildbound_Monsters_Bosses_V2.zip",
+    "sha256": "8929ee2454befec3b27e44f382529ab21870cb3b6bcc510a0cb114415afbda4f"
+  },
+  {
+    "pack": "forest_environment",
+    "source": "Wildbound_Forest_Environment_V2.zip",
+    "sha256": "19eb61e95945a0c9e5e524bfc7f17d618e308a35b8870c894ab0c7718a106951"
+  },
+  {
+    "pack": "items_equipment",
+    "source": "Wildbound_Items_Equipment_V2.zip",
+    "sha256": "7813a5750c060e3fad8df978e3f1ba1626702459aeb652020ae36f1dd6cbeef0"
+  }
+]

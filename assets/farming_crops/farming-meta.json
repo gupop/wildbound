@@ -1,0 +1,410 @@
+{
+  "frameWidth": 32,
+  "frameHeight": 32,
+  "columns": 4,
+  "rows": 9,
+  "cropStages": {
+    "carrot": [
+      "carrot_sprout",
+      "carrot_young",
+      "carrot_developing",
+      "carrot_mature"
+    ],
+    "tomato": [
+      "tomato_sprout",
+      "tomato_young",
+      "tomato_developing",
+      "tomato_mature"
+    ],
+    "cabbage": [
+      "cabbage_sprout",
+      "cabbage_young",
+      "cabbage_developing",
+      "cabbage_mature"
+    ],
+    "wheat": [
+      "wheat_sprout",
+      "wheat_young",
+      "wheat_developing",
+      "wheat_mature"
+    ],
+    "pumpkin": [
+      "pumpkin_sprout",
+      "pumpkin_young",
+      "pumpkin_developing",
+      "pumpkin_mature"
+    ],
+    "strawberry": [
+      "strawberry_sprout",
+      "strawberry_young",
+      "strawberry_developing",
+      "strawberry_mature"
+    ]
+  },
+  "frames": {
+    "carrot_sprout": {
+      "kind": "crop",
+      "crop": "carrot",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 0
+    },
+    "carrot_young": {
+      "kind": "crop",
+      "crop": "carrot",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 1
+    },
+    "carrot_developing": {
+      "kind": "crop",
+      "crop": "carrot",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 2
+    },
+    "carrot_mature": {
+      "kind": "crop",
+      "crop": "carrot",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 3
+    },
+    "tomato_sprout": {
+      "kind": "crop",
+      "crop": "tomato",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 4
+    },
+    "tomato_young": {
+      "kind": "crop",
+      "crop": "tomato",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 5
+    },
+    "tomato_developing": {
+      "kind": "crop",
+      "crop": "tomato",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 6
+    },
+    "tomato_mature": {
+      "kind": "crop",
+      "crop": "tomato",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 7
+    },
+    "cabbage_sprout": {
+      "kind": "crop",
+      "crop": "cabbage",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 8
+    },
+    "cabbage_young": {
+      "kind": "crop",
+      "crop": "cabbage",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 9
+    },
+    "cabbage_developing": {
+      "kind": "crop",
+      "crop": "cabbage",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 10
+    },
+    "cabbage_mature": {
+      "kind": "crop",
+      "crop": "cabbage",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 11
+    },
+    "wheat_sprout": {
+      "kind": "crop",
+      "crop": "wheat",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 12
+    },
+    "wheat_young": {
+      "kind": "crop",
+      "crop": "wheat",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 13
+    },
+    "wheat_developing": {
+      "kind": "crop",
+      "crop": "wheat",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 14
+    },
+    "wheat_mature": {
+      "kind": "crop",
+      "crop": "wheat",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 15
+    },
+    "pumpkin_sprout": {
+      "kind": "crop",
+      "crop": "pumpkin",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 16
+    },
+    "pumpkin_young": {
+      "kind": "crop",
+      "crop": "pumpkin",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 17
+    },
+    "pumpkin_developing": {
+      "kind": "crop",
+      "crop": "pumpkin",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 18
+    },
+    "pumpkin_mature": {
+      "kind": "crop",
+      "crop": "pumpkin",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 19
+    },
+    "strawberry_sprout": {
+      "kind": "crop",
+      "crop": "strawberry",
+      "stage": 0,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 20
+    },
+    "strawberry_young": {
+      "kind": "crop",
+      "crop": "strawberry",
+      "stage": 1,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 21
+    },
+    "strawberry_developing": {
+      "kind": "crop",
+      "crop": "strawberry",
+      "stage": 2,
+      "harvestable": false,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 22
+    },
+    "strawberry_mature": {
+      "kind": "crop",
+      "crop": "strawberry",
+      "stage": 3,
+      "harvestable": true,
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 23
+    },
+    "soil_dry": {
+      "kind": "soil",
+      "watered": false,
+      "index": 24
+    },
+    "soil_wet": {
+      "kind": "soil",
+      "watered": true,
+      "index": 25
+    },
+    "carrot_seeds": {
+      "kind": "item",
+      "crop": "carrot",
+      "index": 26
+    },
+    "tomato_seeds": {
+      "kind": "item",
+      "crop": "tomato",
+      "index": 27
+    },
+    "cabbage_seeds": {
+      "kind": "item",
+      "crop": "cabbage",
+      "index": 28
+    },
+    "wheat_seeds": {
+      "kind": "item",
+      "crop": "wheat",
+      "index": 29
+    },
+    "pumpkin_seeds": {
+      "kind": "item",
+      "crop": "pumpkin",
+      "index": 30
+    },
+    "strawberry_seeds": {
+      "kind": "item",
+      "crop": "strawberry",
+      "index": 31
+    },
+    "watering_can": {
+      "kind": "item",
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 32
+    },
+    "scarecrow": {
+      "kind": "prop",
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": true,
+      "index": 33
+    },
+    "hoe": {
+      "kind": "item",
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 34
+    },
+    "fertilizer": {
+      "kind": "item",
+      "origin": [
+        0.5,
+        1
+      ],
+      "collision": false,
+      "index": 35
+    }
+  }
+}

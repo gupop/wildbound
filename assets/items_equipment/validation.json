@@ -1,0 +1,863 @@
+{
+  "checks": {
+    "dimensions256x256": true,
+    "modeRGBA": true,
+    "exactly64Frames": true,
+    "eightItemsPerCategory": true,
+    "uniqueNames": true,
+    "uniquePixelFrames": true,
+    "everyFrameContainsArtwork": true,
+    "everyFrameHasTransparency": true,
+    "allOuterBordersTransparent": true,
+    "atlasCoordinatesCorrect": true,
+    "javaScriptSyntax": true
+  },
+  "passed": true,
+  "totalFrames": 64,
+  "categoryCounts": {
+    "weapons": 8,
+    "tools": 8,
+    "armor": 8,
+    "crafting_materials": 8,
+    "resources": 8,
+    "food": 8,
+    "recovery_potions": 8,
+    "magic_items": 8
+  },
+  "sheetSHA256": "1e3d73011db0bbdd3f3c27680128eb0424189189b51e8421ce4c307033cf0bfc",
+  "frames": [
+    {
+      "id": "iron_sword",
+      "transparentPixels": 385,
+      "nontransparentPixels": 639,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "stone_spear",
+      "transparentPixels": 277,
+      "nontransparentPixels": 747,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "hunter_bow",
+      "transparentPixels": 251,
+      "nontransparentPixels": 773,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "flint_dagger",
+      "transparentPixels": 363,
+      "nontransparentPixels": 661,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wooden_club",
+      "transparentPixels": 298,
+      "nontransparentPixels": 726,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "battle_axe",
+      "transparentPixels": 256,
+      "nontransparentPixels": 768,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wooden_crossbow",
+      "transparentPixels": 275,
+      "nontransparentPixels": 749,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "thornwood_staff",
+      "transparentPixels": 355,
+      "nontransparentPixels": 669,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "woodcutter_axe",
+      "transparentPixels": 289,
+      "nontransparentPixels": 735,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "iron_pickaxe",
+      "transparentPixels": 264,
+      "nontransparentPixels": 760,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "garden_hoe",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "spade",
+      "transparentPixels": 304,
+      "nontransparentPixels": 720,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "sickle",
+      "transparentPixels": 276,
+      "nontransparentPixels": 748,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "fishing_rod",
+      "transparentPixels": 268,
+      "nontransparentPixels": 756,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "copper_watering_can",
+      "transparentPixels": 287,
+      "nontransparentPixels": 737,
+      "opaquePixels": 1,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wooden_torch",
+      "transparentPixels": 413,
+      "nontransparentPixels": 611,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_hood",
+      "transparentPixels": 263,
+      "nontransparentPixels": 761,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_tunic",
+      "transparentPixels": 265,
+      "nontransparentPixels": 759,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_gloves",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_boots",
+      "transparentPixels": 271,
+      "nontransparentPixels": 753,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wooden_shield",
+      "transparentPixels": 257,
+      "nontransparentPixels": 767,
+      "opaquePixels": 1,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "iron_helmet",
+      "transparentPixels": 248,
+      "nontransparentPixels": 776,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "ranger_cloak",
+      "transparentPixels": 260,
+      "nontransparentPixels": 764,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_belt",
+      "transparentPixels": 312,
+      "nontransparentPixels": 712,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "leather_hide",
+      "transparentPixels": 245,
+      "nontransparentPixels": 779,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "fur_pelt",
+      "transparentPixels": 252,
+      "nontransparentPixels": 772,
+      "opaquePixels": 1,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "coiled_rope",
+      "transparentPixels": 275,
+      "nontransparentPixels": 749,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "linen_cloth",
+      "transparentPixels": 259,
+      "nontransparentPixels": 765,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "iron_ingot",
+      "transparentPixels": 243,
+      "nontransparentPixels": 781,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wooden_planks",
+      "transparentPixels": 248,
+      "nontransparentPixels": 776,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "thread_spool",
+      "transparentPixels": 248,
+      "nontransparentPixels": 776,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "amber_resin",
+      "transparentPixels": 328,
+      "nontransparentPixels": 696,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "oak_log",
+      "transparentPixels": 246,
+      "nontransparentPixels": 778,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "stone_chunk",
+      "transparentPixels": 244,
+      "nontransparentPixels": 780,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "copper_ore",
+      "transparentPixels": 260,
+      "nontransparentPixels": 764,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "coal",
+      "transparentPixels": 252,
+      "nontransparentPixels": 772,
+      "opaquePixels": 2,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "plant_fiber",
+      "transparentPixels": 253,
+      "nontransparentPixels": 771,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "wolf_fang",
+      "transparentPixels": 251,
+      "nontransparentPixels": 773,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "bat_wing",
+      "transparentPixels": 257,
+      "nontransparentPixels": 767,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "slime_gel",
+      "transparentPixels": 245,
+      "nontransparentPixels": 779,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "red_apple",
+      "transparentPixels": 271,
+      "nontransparentPixels": 753,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "carrot",
+      "transparentPixels": 253,
+      "nontransparentPixels": 771,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "forest_mushroom",
+      "transparentPixels": 255,
+      "nontransparentPixels": 769,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "bread",
+      "transparentPixels": 270,
+      "nontransparentPixels": 754,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "cooked_meat",
+      "transparentPixels": 254,
+      "nontransparentPixels": 770,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "woodland_berries",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "grilled_fish",
+      "transparentPixels": 247,
+      "nontransparentPixels": 777,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "vegetable_stew",
+      "transparentPixels": 276,
+      "nontransparentPixels": 748,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "health_potion",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "mana_potion",
+      "transparentPixels": 271,
+      "nontransparentPixels": 753,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "stamina_potion",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "antidote",
+      "transparentPixels": 266,
+      "nontransparentPixels": 758,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "greater_health_flask",
+      "transparentPixels": 243,
+      "nontransparentPixels": 781,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "regeneration_potion",
+      "transparentPixels": 263,
+      "nontransparentPixels": 761,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "restorative_elixir",
+      "transparentPixels": 274,
+      "nontransparentPixels": 750,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "cleansing_vial",
+      "transparentPixels": 362,
+      "nontransparentPixels": 662,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "forest_crystal",
+      "transparentPixels": 253,
+      "nontransparentPixels": 771,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "rune_stone",
+      "transparentPixels": 254,
+      "nontransparentPixels": 770,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "ancient_core",
+      "transparentPixels": 254,
+      "nontransparentPixels": 770,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "fairy_dust",
+      "transparentPixels": 249,
+      "nontransparentPixels": 775,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "spell_scroll",
+      "transparentPixels": 250,
+      "nontransparentPixels": 774,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "jade_leaf_amulet",
+      "transparentPixels": 270,
+      "nontransparentPixels": 754,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "amethyst_ring",
+      "transparentPixels": 298,
+      "nontransparentPixels": 726,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    },
+    {
+      "id": "mossy_spellbook",
+      "transparentPixels": 266,
+      "nontransparentPixels": 758,
+      "opaquePixels": 0,
+      "alphaBounds": [
+        2,
+        2,
+        30,
+        30
+      ],
+      "transparentOuterBorder": true
+    }
+  ],
+  "runtimeTested": false
+}
