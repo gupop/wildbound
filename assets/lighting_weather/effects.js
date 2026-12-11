@@ -1,7 +1,7 @@
 /* Wildbound FX V2: shared canvas overlay renderer. Phaser adapter in phaser-demo.js. */
 (function(root){
 'use strict';
-const PALETTES={morning:{rgb:[221,181,144],a:.17,light:.34},day:{rgb:[248,231,188],a:.04,light:.18},sunset:{rgb:[128,77,102],a:.32,light:.72},night:{rgb:[35,43,81],a:.72,light:1}};
+const PALETTES={morning:{rgb:[245,188,112],a:.06,light:.32},day:{rgb:[255,244,214],a:0,light:.15},sunset:{rgb:[162,72,96],a:.24,light:.74},night:{rgb:[18,26,64],a:.64,light:1}};
 const NAMES=Object.keys(PALETTES), W=448,H=272;
 const DEFAULT_LIGHTS=[{x:172,y:113,r:37,type:'lantern'},{x:188,y:120,r:33,type:'window'},{x:151,y:160,r:48,type:'campfire'},{x:202,y:162,r:37,type:'furnace'}];
 const FRAME={rain:0,fog:1,firefly:2,leaf:3,ember:4,flame:5,glow:6,sunbeam:7};
@@ -10,7 +10,7 @@ function rng(seed){return ()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;ret
 const mix=(a,b,t)=>a+(b-a)*t;
 function paletteAt(h){h=((h%24)+24)%24;let stops=[[0,'night'],[5,'night'],[7,'morning'],[11,'day'],[16,'day'],[18.5,'sunset'],[21,'night'],[24,'night']];for(let i=1;i<stops.length;i++)if(h<=stops[i][0]){let a=PALETTES[stops[i-1][1]],b=PALETTES[stops[i][1]],t=(h-stops[i-1][0])/(stops[i][0]-stops[i-1][0]);t=t*t*(3-2*t);return {rgb:a.rgb.map((v,j)=>mix(v,b.rgb[j],t)),a:mix(a.a,b.a,t),light:mix(a.light,b.light,t)};}return PALETTES.night;}
 class WoodlandFX{
- constructor(atlas,w=W,h=H){this.atlas=atlas;this.width=w;this.height=h;this.canvas=makeCanvas(w,h);this.ctx=this.canvas.getContext('2d');this.shade=makeCanvas(w,h);this.s=this.shade.getContext('2d');this.rng=rng(1927);this.lights=DEFAULT_LIGHTS.map(o=>({...o}));this.hour=12;this.weather='clear';this.auto=false;this.elapsed=0;this.particles=true;this.dynamic=true;this.weatherOpacity={rain:0,fog:0};this.rain=Array.from({length:100},()=>this.particle());this.leaves=Array.from({length:12},()=>this.particle());this.flies=Array.from({length:23},()=>this.particle());}
+ constructor(atlas,w=W,h=H){this.atlas=atlas;this.width=w;this.height=h;this.canvas=makeCanvas(w,h);this.ctx=this.canvas.getContext('2d');this.shade=makeCanvas(w,h);this.s=this.shade.getContext('2d');this.rng=rng(1927);this.lights=DEFAULT_LIGHTS.map(o=>({...o}));this.indoorRects=[];this.hour=12;this.weather='clear';this.auto=false;this.elapsed=0;this.particles=true;this.dynamic=true;this.weatherOpacity={rain:0,fog:0};this.rain=Array.from({length:100},()=>this.particle());this.leaves=Array.from({length:12},()=>this.particle());this.flies=Array.from({length:23},()=>this.particle());}
  particle(){return {x:this.rng()*this.width,y:this.rng()*this.height,v:.5+this.rng(),phase:this.rng()*Math.PI*2};}
  setHour(h){this.hour=((h%24)+24)%24;}
  setWeather(v){if(['clear','rain','fog'].includes(v))this.weather=v;}
@@ -23,8 +23,8 @@ class WoodlandFX{
  for(const l of this.lights)if(l.type==='campfire'||l.type==='furnace'){for(let i=0;i<6;i++){let f=(t*.66+i/6)%1;this.sprite(g,'ember',l.x+Math.sin(f*5+i)*6,l.y-5-f*23,8,8,(1-f)*.85);}}
  for(const q of this.leaves)this.sprite(g,'leaf',q.x,q.y+Math.sin(t+q.phase)*4,9,9,.63*(1-rain*.4),t*.8+q.phase);
  for(const q of this.flies){let a=(.35+.65*Math.max(0,Math.sin(t*2+q.phase)))*p.light*(1-rain);this.sprite(g,'firefly',q.x,q.y,14,14,a);}
- if(rain>.01){for(const q of this.rain)this.sprite(g,'rain',q.x,q.y,15*q.v,22*q.v,rain*.78);g.fillStyle=`rgba(173,196,211,${rain*.07})`;g.fillRect(0,0,w,h);}
- if(fog>.01){for(let i=0;i<7;i++){let x=((i*91+t*7)%(w+200))-100;this.sprite(g,'fog',x,35+(i%4)*75,240,95,.42*fog);}g.fillStyle=`rgba(184,194,187,${fog*.13})`;g.fillRect(0,0,w,h);}}
+ if(rain>.01){const inside=(x,y)=>this.indoorRects.some(r=>x>=r.x&&x<=r.x+r.w&&y>=r.y&&y<=r.y+r.h);for(const q of this.rain)if(!inside(q.x,q.y))this.sprite(g,'rain',q.x,q.y,15*q.v,22*q.v,rain*.78);g.save();if(this.indoorRects.length){g.beginPath();g.rect(0,0,w,h);for(const r of this.indoorRects)g.rect(r.x+r.w,r.y,-r.w,r.h);g.clip('evenodd');}g.fillStyle=`rgba(173,196,211,${rain*.07})`;g.fillRect(0,0,w,h);g.restore();}
+ if(fog>.01){for(let i=0;i<7;i++){let x=((i*91+t*7)%(w+200))-100;this.sprite(g,'fog',x,35+(i%4)*75,240,95,.32*fog);}g.fillStyle=`rgba(184,194,187,${fog*.05})`;g.fillRect(0,0,w,h);}}
  return this.canvas;}
 }
 root.WildboundFX={WoodlandFX,PALETTES,paletteAt,DEFAULT_LIGHTS,FRAME};
